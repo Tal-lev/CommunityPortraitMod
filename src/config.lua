@@ -13,6 +13,7 @@ local config = {
   Artemis = "Base";
   Dionysus = "Base";
   Athena  = "Base";
+  Hermes  = "Base";
   Chaos  = "Base";
 }
 
@@ -29,6 +30,7 @@ local configDesc = {
   Artemis = "Portrait of";
   Dionysus = "Portrait of";
   Athena  = "Portrait of";
+  Hermes  = "Portrait of";
   Chaos  = "Portrait of";
 }
 

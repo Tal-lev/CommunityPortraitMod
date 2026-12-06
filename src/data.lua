@@ -12,6 +12,7 @@ mod.CharDisplayOrder =
     "Artemis",
     "Dionysus",
     "Athena",
+    "Hermes",
     "Chaos",
 }
 
@@ -127,6 +128,15 @@ mod.AnimationDisplayOrder = {
         "SquirrelGirl",
         "Saraswati",
     },
+    Hermes = 
+    {
+        "Base",
+        "KennyOmega",
+        "Aion",
+        "AidenSatyr",
+        "Batman",
+        "Ganesha",
+    },
     Chaos = 
     {
         "Base",
@@ -156,6 +166,7 @@ mod.OriginalAnimations =
         --"Portrait_Zeus_InPerson_01_Exit",
         "Portrait_Zeus_InPerson_Pleased_01",
         --"Portrait_Zeus_InPerson_Pleased_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Zeus_Default_01",
     },
     Hera = 
     {
@@ -174,6 +185,7 @@ mod.OriginalAnimations =
         --"Portrait_Poseidon_Default_01_Exit",
         "Portrait_Poseidon_Displeased_01",
         --"Portrait_Poseidon_Displeased_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Poseidon_Default_01",
     },
     Demeter = 
     {
@@ -185,6 +197,7 @@ mod.OriginalAnimations =
         --"Portrait_Demeter_InPerson_01_Exit",
         "Portrait_Demeter_InPerson_Pleased_01",
         --"Portrait_Demeter_InPerson_Pleased_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Demeter_Default_01",
     },
     Apollo =
     {
@@ -205,6 +218,7 @@ mod.OriginalAnimations =
         --"Portrait_Aphrodite_Default_01_Exit",
         "Portrait_Aphrodite_Displeased_01",
         --"Portrait_Aphrodite_Displeased_01_Exit", 
+        "ModsNikkelMHadesBiomes_Portrait_Aphrodite_Default_01",
     },
     Hephaestus = 
     {
@@ -224,6 +238,7 @@ mod.OriginalAnimations =
     {
         "Portrait_Ares_Default_01",
         --"Portrait_Ares_Default_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Ares_Default_01",
     },
     Artemis =
     {
@@ -231,21 +246,34 @@ mod.OriginalAnimations =
         --"Portrait_Artemis_Default_01_Exit",
         "Portrait_Artemis_Serious_01",
         --"Portrait_Artemis_Serious_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Artemis_Default_01",
     },
     Dionysus =
     {
         "Portrait_Dionysus_Default_01",
         --"Portrait_Dionysus_Default_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Dionysus_Default_01",
     },
     Athena =
     {
         "Portrait_Athena_Default_01",
         --"Portrait_Athena_Default_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Athena_Default_01",
+    },
+    Hermes =
+    {
+        "Portrait_Hermes_Default_01",
+        --"Portrait_Athena_Default_01_Exit",
+        "Portrait_Hermes_Serious_01",
+        "Portrait_Hermes_InPerson_01",
+        "Portrait_Hermes_InPerson_Serious_01",
+        "ModsNikkelMHadesBiomes_Portrait_Hermes_Default_01",
     },
     Chaos = 
     {
         "Portrait_Chaos_Default_01",
         --"Portrait_Chaos_Default_01_Exit",
+        "ModsNikkelMHadesBiomes_Portrait_Chaos_Default_01",
     },
 }
 
