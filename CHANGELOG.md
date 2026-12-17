@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-17
+
 - Added Nymph by Marta.pan.zeri on HadesTheGame reddit.
 - Added Mnemosyne by Marta.pan.zeri on HadesTheGame reddit.
 - Added Nike by Marta.pan.zeri on HadesTheGame reddit.
@@ -45,7 +47,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First version of the mod!
 
-[unreleased]: https://github.com/Tal-lev/CommunityPortraitMod/compare/1.1.0...HEAD
+[unreleased]: https://github.com/Tal-lev/CommunityPortraitMod/compare/1.2.0...HEAD
+[1.2.0]: https://github.com/Tal-lev/CommunityPortraitMod/compare/1.1.0...1.2.0
 [1.1.0]: https://github.com/Tal-lev/CommunityPortraitMod/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/Tal-lev/CommunityPortraitMod/compare/0.3.0...1.0.0
 [0.3.0]: https://github.com/Tal-lev/CommunityPortraitMod/compare/0.2.0...0.3.0
