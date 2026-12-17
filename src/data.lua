@@ -155,6 +155,7 @@ mod.AnimationDisplayOrder = {
     Hermes = 
     {
         "Base",
+        "Hades1",
         "KennyOmega",
         "Aion",
         "AidenSatyr",
