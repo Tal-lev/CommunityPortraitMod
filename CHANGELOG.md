@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Added Nymph by Marta.pan.zeri on HadesTheGame reddit.
+- Added Mnemosyne by Marta.pan.zeri on HadesTheGame reddit.
+- Added Nike by Marta.pan.zeri on HadesTheGame reddit.
+- Added Astar by Marta.pan.zeri on HadesTheGame reddit.
+- Added Hermes H1 portrait
+  
+
 ## [1.1.0] - 2026-12-06
 
 - Added Hermes as option
