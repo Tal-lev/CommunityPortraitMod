@@ -52,6 +52,7 @@ While the mod has been tested decently well it is recommended to backup your sav
 - @BurritoSalavaje for Absolute Batman Portrait.
 - @MinouLyra on the HadesTheGame reddit for Squirrel Girl portrait.
 - @Nocturne219 on twitter for Ganesha and Saraswati portraits.
+- @Marta.Pan.Zeri on the HadesTheGame reddit for Nymph, Mnemosyne, Nike and Astar portraits.
 
 ## Issues
 
