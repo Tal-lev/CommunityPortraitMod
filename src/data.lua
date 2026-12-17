@@ -26,6 +26,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Hera = 
     {
@@ -34,6 +35,9 @@ mod.AnimationDisplayOrder = {
         "Laulaustern",
         "SquirrelGirl",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
     },
     Poseidon = 
     {
@@ -45,6 +49,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Demeter =
     {
@@ -54,6 +59,9 @@ mod.AnimationDisplayOrder = {
         "Laulaustern",
         "SquirrelGirl",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
     },
     Apollo = 
     {
@@ -63,6 +71,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Aphrodite = 
     {
@@ -72,6 +81,9 @@ mod.AnimationDisplayOrder = {
         "Laulaustern",
         "SquirrelGirl",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
     },  
     Hephaestus =
     {
@@ -81,6 +93,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Hestia =
     {
@@ -89,6 +102,9 @@ mod.AnimationDisplayOrder = {
         "Laulaustern",
         "SquirrelGirl",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
     },
     Ares = 
     {
@@ -99,6 +115,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Artemis = 
     {
@@ -108,6 +125,9 @@ mod.AnimationDisplayOrder = {
         "Laulaustern",
         "SquirrelGirl",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
     },
     Dionysus = 
     {
@@ -118,6 +138,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Athena =
     {
@@ -127,6 +148,9 @@ mod.AnimationDisplayOrder = {
         "Laulaustern",
         "SquirrelGirl",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
     },
     Hermes = 
     {
@@ -136,6 +160,7 @@ mod.AnimationDisplayOrder = {
         "AidenSatyr",
         "Batman",
         "Ganesha",
+        "Astar",
     },
     Chaos = 
     {
@@ -151,6 +176,10 @@ mod.AnimationDisplayOrder = {
         "SquirrelGirl",
         "Ganesha",
         "Saraswati",
+        "Nymph",
+        "Mnemosyne",
+        "Nike",
+        "Astar",
     },
 }
 
@@ -289,6 +318,10 @@ mod.NewAnimation =
     SquirrelGirl = "Portrait_Community_SquirrelGirl_Default_01",
     Ganesha = "Portrait_Community_Ganesha_Default_01",
     Saraswati = "Portrait_Community_Saraswati_Default_01",
+    Nymph = "Portrait_Community_Nymph_Default_01",
+    Mnemosyne = "Portrait_Community_Mnemosyne_Default_01",
+    Nike = "Portrait_Community_Nike_Default_01",
+    Astar = "Portrait_Community_Astar_Default_01",
 }
 
 mod.ConfigChanged = 0

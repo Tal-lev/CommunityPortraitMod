@@ -281,6 +281,114 @@ sjson.hook(file, function(data)
 	TextOrder)
 	)
 
+	--Nymph
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Nymph_Default_01",
+		InheritFrom = "Portrait_Base_01",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Nymph_by_Marta.pan.zeri",
+		OffsetX = -70,
+		OffsetY = 20,
+		Alpha = 1,
+		Scale = 0.55,
+	},
+	TextOrder)
+	)
+
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Nymph_Default_01_Exit",
+		InheritFrom = "Portrait_Base_01_Exit",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Nymph_by_Marta.pan.zeri",
+		OffsetX = -70,
+		OffsetY = 20,
+		Alpha = 1,
+		Scale = 0.55,
+	},
+	TextOrder)
+	)
+
+	--Mnemosyne
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Mnemosyne_Default_01",
+		InheritFrom = "Portrait_Base_01",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Mnemosyne_by_Marta.pan.zeri",
+		OffsetX = -70,
+		OffsetY = 20,
+		Alpha = 1,
+		Scale = 0.55,
+	},
+	TextOrder)
+	)
+
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Mnemosyne_Default_01_Exit",
+		InheritFrom = "Portrait_Base_01_Exit",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Mnemosyne_by_Marta.pan.zeri",
+		OffsetX = -70,
+		OffsetY = 20,
+		Alpha = 1,
+		Scale = 0.55,
+	},
+	TextOrder)
+	)
+
+	--Nike
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Nike_Default_01",
+		InheritFrom = "Portrait_Base_01",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Nike_by_Marta.pan.zeri",
+		OffsetX = -40,
+		OffsetY = 0,
+		Alpha = 1,
+		Scale = 0.45,
+	},
+	TextOrder)
+	)
+
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Nike_Default_01_Exit",
+		InheritFrom = "Portrait_Base_01_Exit",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Nike_by_Marta.pan.zeri",
+		OffsetX = -40,
+		OffsetY = 0,
+		Alpha = 1,
+		Scale = 0.45,
+	},
+	TextOrder)
+	)
+
+	--Astar
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Astar_Default_01",
+		InheritFrom = "Portrait_Base_01",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Astar_by_Marta.pan.zeri",
+		OffsetX = -70,
+		OffsetY = 20,
+		Alpha = 1,
+		Scale = 0.55,
+	},
+	TextOrder)
+	)
+
+	table.insert(data.Animations, sjson.to_object(
+	{
+		Name = "Portrait_Community_Astar_Default_01_Exit",
+		InheritFrom = "Portrait_Base_01_Exit",
+		FilePath = "JarlUlsfark-CommunityPortraitMod\\Astar_by_Marta.pan.zeri",
+		OffsetX = -70,
+		OffsetY = 20,
+		Alpha = 1,
+		Scale = 0.55,
+	},
+	TextOrder)
+	)
+
 	--H1 Gods
 	table.insert(data.Animations, sjson.to_object(
 	{
@@ -484,6 +592,28 @@ sjson.hook(file, function(data)
       Name = "Portrait_H1Community_Demeter_Default_01_Exit",
       InheritFrom = "Portrait_Base_01_Exit",
       FilePath = "JarlUlsfark-H1PortraitMod\\Portraits_Demeter_01",
+	  OffsetX = -50.0,
+	  OffsetY = 20.0,
+    },
+	TextOrder)
+	)
+
+	table.insert(data.Animations, sjson.to_object(
+	{
+      Name = "Portrait_H1Community_Hermes_Default_01",
+      InheritFrom = "Portrait_God_01",
+      FilePath = "JarlUlsfark-H1PortraitMod\\Portraits_Hermes_01",
+	  OffsetX = -50.0,
+	  OffsetY = 20.0,
+    },
+	TextOrder)
+	)
+
+	table.insert(data.Animations, sjson.to_object(
+    {
+      Name = "Portrait_H1Community_Hermes_Default_01_Exit",
+      InheritFrom = "Portrait_Base_01_Exit",
+      FilePath = "JarlUlsfark-H1PortraitMod\\Portraits_Hermes_01",
 	  OffsetX = -50.0,
 	  OffsetY = 20.0,
     },
